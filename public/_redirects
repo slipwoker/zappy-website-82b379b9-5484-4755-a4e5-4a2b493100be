@@ -1,5 +1,5 @@
 # Clean URL redirects for Render static hosting
-# Generated: 2026-11-29T10:27:52.190Z
+# Generated: 2026-11-29T11:10:07.405Z
 # NOTE: Render uses render.yaml for routing, not _redirects (that is Netlify)
 # This file is kept for reference only
 
@@ -23,6 +23,7 @@
 /professional-articles/ai-privacy-privilege-evidence  /professional-articles/ai-privacy-privilege-evidence.html  200!
 /contact  /contact.html  200!
 /divorce-lawyer  /divorce-lawyer.html  200!
+/wills-and-inheritance  /wills-and-inheritance.html  200!
 
 # Legal pages - redirect old .html URLs to friendly URLs
 /privacy.html  /privacy  301
